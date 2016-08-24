@@ -1,8 +1,3 @@
----
-title: "Bio3D Tutorial"
-author: "Rita Giordano"
-output: pdf_document
----
 
 ## Bio3D
 
